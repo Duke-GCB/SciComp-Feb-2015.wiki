@@ -1,0 +1,7 @@
+Course abstract:
+
+## Original (at Duke Library):
+This workshop will teach basic skills, concepts, and tools empowering students to do more computational science with less pain, and in ways that is more maintainable and reusable by their future selves. The course is a part of the GCB Academy offered by Duke's Center for Genomic and Computational Biology, and is targeted at graduate and undergraduate students, postdocs, and early career faculty in genomic and computational biology.
+
+## Long version (for GCB website):
+Computing has become an integral and indispensable part of genomic biology. This course teaches basic skills in scientific computing, with a focus on applications for genomic science, aimed at making you more productive, your computational work more reliable, and your research easier to reproduce and extend, including by your future self. The course includes introductions to (1) using Unix shell commands to efficiently find, organize, and stage data for analysis; (2) basic data types, control flows, functions, and 3rd party packages for the Python programming language commonly encountered in scientific computing; (3) using version control to manage with confidence the numerous directions research code takes from inception to publication; and (4) techniques for optimizing how your computational analyses run on a high-performance computing cluster. The format of the course is inspired by the acclaimed Software Carpentry-style bootcamps. Hence, this is a fully hands-on workshop, and students are expected to bring a laptop.
