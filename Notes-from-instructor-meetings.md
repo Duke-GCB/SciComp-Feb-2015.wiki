@@ -1,6 +1,11 @@
-## Instructors' Meeting, Jan 22
+## Jan 27
 
-For reference: [Data carpentry shell cheatshee](https://github.com/datacarpentry/datacarpentry/blob/master/cheatsheets/shell.md)
+* have VMs set up
+* discussion of using tunneling to show ipython notebook, especially for plotting
+
+## Jan 22
+
+For reference: [Data carpentry shell cheatsheet](https://github.com/datacarpentry/datacarpentry/blob/master/cheatsheets/shell.md)
 
 Findings re: questions:
 re #2: scope yes, and there is a pretty minimal install to get a
@@ -8,7 +13,7 @@ command line rsync windows port. It doesn't get added to your
 path by default but we can probably turn that into an exercise as part
 of the bash section.
 
-## Instructors’ Meeting, Jan 13
+## Jan 13
 
 * Karen will teach bash
 * Scott and Dan will teach Python
